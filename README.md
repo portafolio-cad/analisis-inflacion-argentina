@@ -62,7 +62,8 @@ Python, pandas, matplotlib y Jupyter Notebook.
 
 - `analisis-inflacion-argentina.ipynb`: el análisis completo, paso a paso.
 - `serie_ipc_divisiones_limpio.csv`: los datos limpios.
-
+- `serie_ipc_divisiones.csv`: los datos originales.
+- 
 ## Autor
 
 Carlos L. · Analista de datos junior · https://www.workana.com/freelancer/2ebbd45a1811308fb2f2f3f5ea591fa6
